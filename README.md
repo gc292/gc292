@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gc292/gc292/main/dark_mode_compact.svg?v=de3b68eef969">
-  <source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/gc292/gc292/main/light_mode_compact.svg?v=1cf828e3c910">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gc292/gc292/main/dark_mode.svg?v=dc89833fa48f">
-  <img src="https://raw.githubusercontent.com/gc292/gc292/main/light_mode.svg?v=fa1f3f0f7eca" width="100%" alt="guilherme@gc292 — GC ASCII neofetch profile. Ubuntu and Windows; MSc student in Telecommunications and Informatics at Instituto Superior Técnico; VS Code and IntelliJ IDEA. Programming: Java, Python, C++. Computer languages: SQL, Bash, YAML. Spoken languages: Portuguese and English. Hobbies: cybersecurity, distributed systems, self-hosting, AI and automation, homelabbing and PC building. GitHub statistics update daily using public indexed data. Uptime represents GitHub account age.">
+  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gc292/gc292/main/dark_mode_compact.svg?v=c4819fc5e17b">
+  <source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/gc292/gc292/main/light_mode_compact.svg?v=471a7b84aabb">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gc292/gc292/main/dark_mode.svg?v=b88575229704">
+  <img src="https://raw.githubusercontent.com/gc292/gc292/main/light_mode.svg?v=51e5bfd71b7e" width="100%" alt="guilherme@gc292 — GC ASCII neofetch profile. Ubuntu and Windows; MSc student in Telecommunications and Informatics at Instituto Superior Técnico; VS Code and IntelliJ IDEA. Programming: Java, Python, C++. Computer languages: SQL, Bash, YAML. Spoken languages: Portuguese and English. Hobbies: cybersecurity, distributed systems, self-hosting, AI and automation, homelabbing and PC building. GitHub statistics update daily using public indexed data. Uptime represents GitHub account age.">
 </picture>
 
 <p align="right">
