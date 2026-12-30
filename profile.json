@@ -1,0 +1,50 @@
+{
+  "username": "gc292",
+  "heading": "guilherme@gc292",
+  "system": [
+    [
+      "OS",
+      "Ubuntu, Windows"
+    ],
+    [
+      "Host",
+      "Instituto Superior Técnico"
+    ],
+    [
+      "Kernel",
+      "MSc Telecommunications & Informatics"
+    ],
+    [
+      "IDE",
+      "VS Code, IntelliJ IDEA"
+    ]
+  ],
+  "languages": [
+    [
+      "Languages.Programming",
+      "Java, Python, Go"
+    ],
+    [
+      "Languages.Computer",
+      "SQL, Bash, YAML"
+    ],
+    [
+      "Languages.Real",
+      "Portuguese, English"
+    ]
+  ],
+  "hobbies": [
+    [
+      "Hobbies",
+      "network security, app security, Cloud,"
+    ],
+    [
+      "",
+      "self-hosting, local AI"
+    ],
+    [
+      "Hobbies.Hardware",
+      "Homelabbing, PC Building"
+    ]
+  ]
+}
